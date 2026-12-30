@@ -133,7 +133,7 @@ The 3D vehicle is adapted from [Car Concept](https://github.com/KhronosGroup/glT
 
 The web adaptation removes plate and steering-emblem meshes, original variants, unused images and channels, and sidewall marking textures. Normals are repacked; runtime PBR finishes, lighting and camera choreography are customized. The original model remains separate; the published adapted GLB is 4,873,508 bytes with 95 meshes and 22 materials. Excluded logos and trademarks are not licensed by CC BY 4.0; see [upstream trademark notice](https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/LICENSES/LicenseRef-LegalMark-Khronos.txt). The included model-derived imagery is based on the adapted vehicle.
 
-The project is a concept portfolio piece. This repository does not imply affiliation with the original model creator or any automotive manufacturer. The asset license applies to the model and derived model assets, not an unrestricted license to all project code.
+The project is a concept portfolio piece. This repository does not imply affiliation with the original model creator or any automotive manufacturer. Original project source code is distributed under the root [MIT license](LICENSE). The adapted vehicle model and model-derived assets remain under CC BY 4.0 with the attribution and trademark exclusions described above.
 
 ## معرفی فارسی
 
@@ -156,6 +156,7 @@ The project is a concept portfolio piece. This repository does not imply affilia
 ---
 
 **Developer / توسعه‌دهنده:** [Mohammad Borji](https://github.com/MohammadBorji83)
+
 
 
 
